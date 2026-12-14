@@ -1,0 +1,6 @@
+
+src-tauri/target/
+
+release-build/
+node_modules/
+dist/

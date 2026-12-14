@@ -1,0 +1,11 @@
+{
+    "devDependencies":  {
+                            "@tauri-apps/cli":  "^2.13.1"
+                        },
+    "dependencies":  {
+                         "@tauri-apps/api":  "^2.13.0"
+                     },
+    "scripts":  {
+                    "tauri":  "tauri"
+                }
+}
