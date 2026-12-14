@@ -1,7 +1,7 @@
 {
     "$schema":  "../node_modules/@tauri-apps/cli/config.schema.json",
     "productName":  "Algorithm Assignment 3",
-    "version":  "0.1.4",
+    "version":  "0.1.5",
     "identifier":  "com.parthivatla.algoassignment3",
     "build":  {
                   "frontendDist":  "../Algorithm-Analysis-Design-Assignment-3-Solutions-main/dist",
