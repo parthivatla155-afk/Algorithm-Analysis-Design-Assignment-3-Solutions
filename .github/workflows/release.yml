@@ -20,10 +20,7 @@ jobs:
 
       - uses: dtolnay/rust-toolchain@stable
 
-      - name: Install dependencies and build frontend
-        run: |
-          npm install --legacy-peer-deps
-          npm run build
+      - run: npm install --legacy-peer-deps
 
       - uses: tauri-apps/tauri-action@v0
         env:

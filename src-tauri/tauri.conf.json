@@ -4,8 +4,8 @@
     "version":  "0.1.5",
     "identifier":  "com.parthivatla.algoassignment3",
     "build":  {
-                  "frontendDist":  "../Algorithm-Analysis-Design-Assignment-3-Solutions-main/dist",
-                  "beforeBuildCommand":  "cd Algorithm-Analysis-Design-Assignment-3-Solutions-main \u0026\u0026 npm install --legacy-peer-deps \u0026\u0026 npm run build"
+                  "frontendDist":  "../dist",
+                  "beforeBuildCommand":  "npm run build"
               },
     "app":  {
                 "windows":  [
